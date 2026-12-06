@@ -2,3 +2,6 @@
 config.json
 .ipynb_checkpoints/
 test.ipynb
+__pycache__/
+*.pyc
+*.pyo

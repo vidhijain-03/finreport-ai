@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinReport AI | Annual report research</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/script.js" defer></script>
+</head>
+<body>
+<header><div class="header-inner"><a class="brand" href="/"><span class="brand-mark">F</span> FinReport <span>AI</span></a><span class="header-note">Document-grounded financial research</span><a class="api" href="/docs">API docs ↗</a></div></header>
+<main>
+  <section class="intro"><p class="eyebrow">ANNUAL REPORT KNOWLEDGE ENGINE</p><h1>Find the figures.<br>Verify the source.</h1><p>Upload an annual report, ask a financial question and inspect the evidence behind each answer.</p></section>
+  <div class="workspace">
+    <aside class="panel">
+      <h2><span class="step">01</span> Your reports</h2>
+      <form id="upload-form">
+        <label class="file-zone" for="pdf"><span class="upload-icon">↑</span><strong>Select annual report</strong><span>PDF only <span id="file-limit"></span></span><input id="pdf" name="file" type="file" accept="application/pdf,.pdf" required></label>
+        <p id="file-name" class="muted"></p>
+        <button id="upload-btn" type="submit">Upload &amp; index</button>
+      </form>
+      <p id="upload-status" class="status" role="status" aria-live="polite"></p>
+      <hr>
+      <label for="document">Indexed reports</label>
+      <select id="document"><option value="">Select a report</option></select>
+      <button id="refresh" type="button" class="secondary">Refresh reports</button>
+      <p class="muted">Reports are indexed separately. Questions are limited to the selected report.</p>
+    </aside>
+    <section class="panel question-panel">
+      <h2><span class="step">02</span> Ask a question</h2>
+      <form id="question-form">
+        <label for="question">Financial question</label>
+        <textarea id="question" rows="4" required placeholder="What was the consolidated revenue for FY 2026?"></textarea>
+        <button id="ask-btn" type="submit">Generate answer</button>
+      </form>
+      <p id="answer-status" class="status" role="status" aria-live="polite"></p>
+      <div id="answer-area" hidden>
+        <hr><div class="result-heading"><h2>Answer</h2><span id="answer-tag" class="tag"></span></div>
+        <div id="answer-text" class="answer" aria-live="polite"></div>
+        <section id="citation-area"><h3>Source evidence <span id="citation-count"></span></h3><div id="citations"></div></section>
+      </div>
+      <div id="empty" class="empty"><span>◎</span><p>Answers and page-level citations will appear here.</p></div>
+    </section>
+  </div>
+  <footer>Source excerpts come from the extracted PDF. Page numbers refer to physical PDF pages, not necessarily printed page labels. Review material figures against the original report.</footer>
+</main>
+</body>
+</html>

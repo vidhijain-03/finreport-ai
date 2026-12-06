@@ -1,0 +1,10 @@
+{
+  "document_id": "300e79818d264534b1289855fee443d1",
+  "namespace": "300e79818d264534b1289855fee443d1",
+  "file_name": "infosys-ar-26-1-100.pdf",
+  "chunks": 296,
+  "insert_count": 296,
+  "error_count": 0,
+  "embedding_model": "mixedbread-ai/mxbai-embed-large-v1",
+  "index_name": "finreport-ai"
+}

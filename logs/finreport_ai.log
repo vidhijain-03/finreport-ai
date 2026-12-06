@@ -1,0 +1,425 @@
+2026-12-05 00:00:15 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:02:19 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:03:55 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:07:07 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:10:32 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:10:41 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 00:17:41 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 00:18:36 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:18:46 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 00:21:20 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26.pdf
+2026-12-05 00:21:20 | ERROR | FinReportAI | upload | Ingestion failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 216, in upload
+    result = app.state.pipeline.run(path)
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 30, in run
+    model_path = self._path('bm25', document_id)
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 20, in _path
+    return self.root / self.config['paths'][kind] / f'{document_id}.json'
+                       ~~~~~~~~~~~~~~~~~~~~^^^^^^
+KeyError: 'bm25'
+2026-12-05 00:23:23 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 00:24:04 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:24:14 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 00:24:32 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26.pdf
+2026-12-05 00:24:32 | INFO | FinReportAI | run | Extracting infosys-ar-26.pdf (de6b2d7b1f41402abbaab9e4fefe7009)
+2026-12-05 00:30:32 | INFO | FinReportAI | run | Created 1463 chunks
+2026-12-05 00:30:32 | ERROR | FinReportAI | upload | Ingestion failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 216, in upload
+    result = app.state.pipeline.run(path)
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 39, in run
+    counts = self.pinecone_helper.insertData(chunks, document_id, model_path)
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 62, in insertData
+    bm25 = self._bm25()
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 46, in _bm25
+    return BM25Encoder(**self.__config['sparse_embedding'])
+                         ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+KeyError: 'sparse_embedding'
+2026-12-05 00:30:49 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 00:32:39 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 00:32:48 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 00:33:00 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26.pdf
+2026-12-05 00:33:00 | INFO | FinReportAI | run | Extracting infosys-ar-26.pdf (4c2571886af64b8b81b125673679a049)
+2026-12-05 18:34:49 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 18:35:09 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 18:43:52 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26-1-100.pdf
+2026-12-05 18:43:52 | INFO | FinReportAI | run | Extracting infosys-ar-26-1-100.pdf (47be128c5bc0410ea8b8c32cb1bfb17b)
+2026-12-05 18:45:31 | INFO | FinReportAI | run | Created 296 chunks
+2026-12-05 18:45:37 | ERROR | FinReportAI | connect | Failed to connect Pinecone Index
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 32, in connect
+    raise ValueError('Use a dotproduct dense index with the configured embedding dimension')
+ValueError: Use a dotproduct dense index with the configured embedding dimension
+2026-12-05 18:45:37 | WARNING | FinReportAI | upload | Invalid document: Use a dotproduct dense index with the configured embedding dimension
+2026-12-05 19:14:23 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 19:18:29 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 19:18:40 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 19:19:02 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26-1-100.pdf
+2026-12-05 19:19:02 | INFO | FinReportAI | run | Extracting infosys-ar-26-1-100.pdf (4f4a13fb4be14d9aa1dfb357cf500eca)
+2026-12-05 19:20:27 | INFO | FinReportAI | run | Created 296 chunks
+2026-12-05 19:20:31 | ERROR | FinReportAI | connect | Failed to connect Pinecone Index
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 32, in connect
+    raise ValueError('Use a dotproduct dense index with the configured embedding dimension')
+ValueError: Use a dotproduct dense index with the configured embedding dimension
+2026-12-05 19:20:31 | WARNING | FinReportAI | upload | Invalid document: Use a dotproduct dense index with the configured embedding dimension
+2026-12-05 19:36:23 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 19:37:44 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 19:37:57 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 19:38:38 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26-1-100.pdf
+2026-12-05 19:38:38 | INFO | FinReportAI | run | Extracting infosys-ar-26-1-100.pdf (f3ecd9e0a9c24522b26446d555b09975)
+2026-12-05 19:39:42 | INFO | FinReportAI | run | Created 296 chunks
+2026-12-05 19:39:45 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-05 19:45:09 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 19:45:17 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 19:45:48 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26-1-100.pdf
+2026-12-05 19:45:48 | INFO | FinReportAI | run | Extracting infosys-ar-26-1-100.pdf (3aea0c0da83e4c52b2c09dd188f93b3f)
+2026-12-05 19:47:16 | INFO | FinReportAI | run | Created 296 chunks
+2026-12-05 19:47:19 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-05 21:13:08 | ERROR | FinReportAI | insertData | Upsert failed after 0 acknowledged records
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 92, in insertData
+    record = {'id': chunk['id'], 'values': d, 'sparse_values': self._check_sparse(s), 'metadata': chunk['metadata']}
+                                                               ~~~~~~~~~~~~~~~~~~^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 50, in _check_sparse
+    if len(indices) != len(values) or len(indices) > self.__config['pinecone']['sparse_max_nonzero']:
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'sparse_max_nonzero'
+2026-12-05 21:13:10 | ERROR | FinReportAI | run | Cleanup failed; remove incomplete namespace 3aea0c0da83e4c52b2c09dd188f93b3f manually
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 39, in run
+    counts = self.pinecone_helper.insertData(chunks, document_id, model_path)
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 92, in insertData
+    record = {'id': chunk['id'], 'values': d, 'sparse_values': self._check_sparse(s), 'metadata': chunk['metadata']}
+                                                               ~~~~~~~~~~~~~~~~~~^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 50, in _check_sparse
+    if len(indices) != len(values) or len(indices) > self.__config['pinecone']['sparse_max_nonzero']:
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'sparse_max_nonzero'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 51, in run
+    self.pinecone_helper.index.delete(delete_all=True, namespace=document_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\utils\error_handling.py", line 10, in inner_func
+    return func(*args, **kwargs)
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\data\index.py", line 288, in delete
+    return self._vector_api.delete(
+           ~~~~~~~~~~~~~~~~~~~~~~~^
+        DeleteRequest(
+        ^^^^^^^^^^^^^^
+    ...<4 lines>...
+        **{k: v for k, v in kwargs.items() if k in _OPENAPI_ENDPOINT_PARAMS},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 772, in __call__
+    return self.callable(self, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api\data_plane_api.py", line 347, in __delete
+    return self.call_with_http_info(**kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 834, in call_with_http_info
+    return self.api_client.call_api(
+           ~~~~~~~~~~~~~~~~~~~~~~~~^
+        self.settings['endpoint_path'], self.settings['http_method'],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<13 lines>...
+        _host=_host,
+        ^^^^^^^^^^^^
+        collection_formats=params['collection_format'])
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 409, in call_api
+    return self.__call_api(resource_path, method,
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+                           path_params, query_params, header_params,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+                           _preload_content, _request_timeout, _host,
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                           _check_type)
+                           ^^^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 203, in __call_api
+    raise e
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 196, in __call_api
+    response_data = self.request(
+        method, url, query_params=query_params, headers=header_params,
+        post_params=post_params, body=body,
+        _preload_content=_preload_content,
+        _request_timeout=_request_timeout)
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\api_client.py", line 455, in request
+    return self.rest_client.POST(url,
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^
+                                 query_params=query_params,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+                                 _request_timeout=_request_timeout,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 body=body)
+                                 ^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\rest.py", line 302, in POST
+    return self.request("POST", url,
+           ~~~~~~~~~~~~^^^^^^^^^^^^^
+                        headers=headers,
+                        ^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+                        _request_timeout=_request_timeout,
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                        body=body)
+                        ^^^^^^^^^^
+  File "D:\finreport-ai\.venv\Lib\site-packages\pinecone\core\client\rest.py", line 256, in request
+    raise NotFoundException(http_resp=r)
+pinecone.core.client.exceptions.NotFoundException: (404)
+Reason: Not Found
+HTTP response headers: HTTPHeaderDict({'Date': 'Sat, 05 Dec 2026 15:43:11 GMT', 'Content-Type': 'application/json', 'Content-Length': '55', 'Connection': 'keep-alive', 'x-pinecone-request-latency-ms': '38', 'x-envoy-upstream-service-time': '39', 'x-pinecone-response-duration-ms': '40', 'server': 'envoy'})
+HTTP response body: {"code":5,"message":"Namespace not found","details":[]}
+
+2026-12-05 21:13:10 | ERROR | FinReportAI | upload | Ingestion failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 216, in upload
+    result = app.state.pipeline.run(path)
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 39, in run
+    counts = self.pinecone_helper.insertData(chunks, document_id, model_path)
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 92, in insertData
+    record = {'id': chunk['id'], 'values': d, 'sparse_values': self._check_sparse(s), 'metadata': chunk['metadata']}
+                                                               ~~~~~~~~~~~~~~~~~~^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 50, in _check_sparse
+    if len(indices) != len(values) or len(indices) > self.__config['pinecone']['sparse_max_nonzero']:
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'sparse_max_nonzero'
+2026-12-05 21:25:11 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-05 21:40:27 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-05 21:40:41 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-05 21:41:20 | INFO | FinReportAI | upload | Uploading PDF: infosys-ar-26-1-100.pdf
+2026-12-05 21:41:20 | INFO | FinReportAI | run | Extracting infosys-ar-26-1-100.pdf (300e79818d264534b1289855fee443d1)
+2026-12-05 21:44:27 | INFO | FinReportAI | run | Created 296 chunks
+2026-12-05 21:44:32 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-05 23:20:05 | INFO | FinReportAI | send | Inserted 73/296 vectors
+2026-12-05 23:20:07 | INFO | FinReportAI | send | Inserted 144/296 vectors
+2026-12-06 00:05:25 | INFO | FinReportAI | send | Inserted 220/296 vectors
+2026-12-06 00:05:26 | INFO | FinReportAI | send | Inserted 293/296 vectors
+2026-12-06 00:05:26 | INFO | FinReportAI | send | Inserted 296/296 vectors
+2026-12-06 00:05:27 | INFO | FinReportAI | upload | Document indexed successfully: infosys-ar-26-1-100.pdf
+2026-12-06 00:06:56 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 00:08:38 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 00:08:50 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 00:09:09 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 53, in Response
+    if not query or len(query) > self.config['application']['max_question_chars']:
+                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'max_question_chars'
+2026-12-06 00:09:25 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 00:10:13 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 00:10:27 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 00:10:38 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 55, in Response
+    contexts = self.retrieve_context(query, document_id)
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 22, in retrieve_context
+    for match in self.pipeline.search(query, document_id):
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 62, in search
+    return self.pinecone_helper.search(query, document_id, self._path('bm25', document_id))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 113, in search
+    alpha = settings['alpha']
+            ~~~~~~~~^^^^^^^^^
+KeyError: 'alpha'
+2026-12-06 00:10:38 | INFO | FinReportAI | Response | Answer pipeline took 0.03 seconds
+2026-12-06 00:10:38 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 55, in Response
+    contexts = self.retrieve_context(query, document_id)
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 22, in retrieve_context
+    for match in self.pipeline.search(query, document_id):
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 62, in search
+    return self.pinecone_helper.search(query, document_id, self._path('bm25', document_id))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 113, in search
+    alpha = settings['alpha']
+            ~~~~~~~~^^^^^^^^^
+KeyError: 'alpha'
+2026-12-06 00:11:48 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 00:15:21 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 00:15:30 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 00:15:39 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 55, in Response
+    contexts = self.retrieve_context(query, document_id)
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 22, in retrieve_context
+    for match in self.pipeline.search(query, document_id):
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 62, in search
+    return self.pinecone_helper.search(query, document_id, self._path('bm25', document_id))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 116, in search
+    dense = self.__model.embed_query(query)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingModel' object has no attribute 'embed_query'
+2026-12-06 00:15:39 | INFO | FinReportAI | Response | Answer pipeline took 0.03 seconds
+2026-12-06 00:15:39 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 55, in Response
+    contexts = self.retrieve_context(query, document_id)
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 22, in retrieve_context
+    for match in self.pipeline.search(query, document_id):
+                 ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\ingestion.py", line 62, in search
+    return self.pinecone_helper.search(query, document_id, self._path('bm25', document_id))
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\helpers\PineconeHelper.py", line 116, in search
+    dense = self.__model.embed_query(query)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'EmbeddingModel' object has no attribute 'embed_query'
+2026-12-06 00:20:44 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 09:31:47 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 09:32:31 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 09:42:01 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-06 09:42:04 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 09:42:04 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 58, in Response
+    evidence = self.prepare_context(self.rerank_context(query, contexts))
+                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 32, in rerank_context
+    return self.ranker.rerank(query, contexts)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\retrieval\reranker.py", line 22, in rerank
+    width, overlap = self.config['window_words'], self.config['overlap_words']
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'window_words'
+2026-12-06 09:42:04 | INFO | FinReportAI | Response | Answer pipeline took 15.81 seconds
+2026-12-06 09:42:04 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 58, in Response
+    evidence = self.prepare_context(self.rerank_context(query, contexts))
+                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 32, in rerank_context
+    return self.ranker.rerank(query, contexts)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\retrieval\reranker.py", line 22, in rerank
+    width, overlap = self.config['window_words'], self.config['overlap_words']
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+KeyError: 'window_words'
+2026-12-06 10:17:18 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 10:20:45 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 10:20:59 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 10:22:30 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-06 10:22:32 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:22:34 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 58, in Response
+    evidence = self.prepare_context(self.rerank_context(query, contexts))
+                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 32, in rerank_context
+    return self.ranker.rerank(query, contexts)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\retrieval\reranker.py", line 55, in rerank
+    self.__loggerObj.info(
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'FlashRankReranker' object has no attribute '_FlashRankReranker__loggerObj'
+2026-12-06 10:22:34 | INFO | FinReportAI | Response | Answer pipeline took 7.94 seconds
+2026-12-06 10:22:34 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 58, in Response
+    evidence = self.prepare_context(self.rerank_context(query, contexts))
+                                    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 32, in rerank_context
+    return self.ranker.rerank(query, contexts)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\finreport-ai\src\retrieval\reranker.py", line 55, in rerank
+    self.__loggerObj.info(
+    ^^^^^^^^^^^^^^^^
+AttributeError: 'FlashRankReranker' object has no attribute '_FlashRankReranker__loggerObj'
+2026-12-06 10:23:32 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 10:25:30 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 10:25:38 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 10:25:59 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-06 10:26:01 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:26:03 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 61, in Response
+    response = self.ai.generate(self.generate_prompt(query, evidence))
+  File "D:\finreport-ai\src\providers\gemini_provider.py", line 20, in generate
+    max_output_tokens=self.config['max_output_tokens'],
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'max_output_tokens'
+2026-12-06 10:26:04 | INFO | FinReportAI | Response | Answer pipeline took 10.69 seconds
+2026-12-06 10:26:04 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 61, in Response
+    response = self.ai.generate(self.generate_prompt(query, evidence))
+  File "D:\finreport-ai\src\providers\gemini_provider.py", line 20, in generate
+    max_output_tokens=self.config['max_output_tokens'],
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'max_output_tokens'
+2026-12-06 10:26:44 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:26:45 | ERROR | FinReportAI | Response | Answer generation failed for document 300e79818d264534b1289855fee443d1
+Traceback (most recent call last):
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 61, in Response
+    response = self.ai.generate(self.generate_prompt(query, evidence))
+  File "D:\finreport-ai\src\providers\gemini_provider.py", line 20, in generate
+    max_output_tokens=self.config['max_output_tokens'],
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'max_output_tokens'
+2026-12-06 10:26:45 | INFO | FinReportAI | Response | Answer pipeline took 2.91 seconds
+2026-12-06 10:26:45 | ERROR | FinReportAI | answer | Answer endpoint failed
+Traceback (most recent call last):
+  File "D:\finreport-ai\main.py", line 348, in answer
+    response = app.state.answer_generator.Response(
+        request.query,
+        request.document_id
+    )
+  File "D:\finreport-ai\src\pipeline\rag_pipeline.py", line 61, in Response
+    response = self.ai.generate(self.generate_prompt(query, evidence))
+  File "D:\finreport-ai\src\providers\gemini_provider.py", line 20, in generate
+    max_output_tokens=self.config['max_output_tokens'],
+                      ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'max_output_tokens'
+2026-12-06 10:27:44 | INFO | FinReportAI | lifespan | FinReport AI shutting down
+2026-12-06 10:28:35 | INFO | FinReportAI | lifespan | Starting FinReport AI
+2026-12-06 10:28:47 | INFO | FinReportAI | lifespan | Application initialized successfully
+2026-12-06 10:29:06 | INFO | FinReportAI | connect | Pinecone Index Connected Successfully
+2026-12-06 10:29:08 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:29:13 | INFO | FinReportAI | Response | Answer pipeline took 11.67 seconds
+2026-12-06 10:29:50 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:29:54 | INFO | FinReportAI | Response | Answer pipeline took 5.29 seconds
+2026-12-06 10:31:45 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:31:49 | INFO | FinReportAI | Response | Answer pipeline took 6.29 seconds
+2026-12-06 10:32:55 | INFO | FinReportAI | retrieve_context | Retrieved 10 unique chunks
+2026-12-06 10:32:59 | INFO | FinReportAI | Response | Answer pipeline took 6.62 seconds

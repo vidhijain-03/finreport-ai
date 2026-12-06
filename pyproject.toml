@@ -1,0 +1,41 @@
+[project]
+name = "finreport-ai"
+version = "0.1.0"
+description = "Provider-agnostic annual report knowledge engine using hybrid RAG, financial table extraction and citation-based question answering."
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    # PDF extraction
+    "pymupdf>=2.2",
+    # Dense embeddings
+    "sentence-transformers>=6.3.0",
+    # Vector database and sparse embeddings
+    "pinecone-client==3.2.2",
+    # Reranking
+    "flashrank>=0.2.10",
+    # LLM providers
+    "google-genai>=1.0.0",
+    # Configuration
+    "python-dotenv>=1.0.1",
+    # Backend
+    "fastapi>=0.115.0",
+    "uvicorn>=0.34.0",
+    "pydantic>=2.0.0",
+    # Frontend and file upload
+    "jinja2>=3.1.0",
+    "python-multipart>=0.0.18",
+    "pinecone-text>=0.11.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+    "pytest>=8.0.0",
+    "httpx>=0.28.0",
+]
+
+[tool.uv]
+override-dependencies = [
+    "mmh3==5.1.0",
+]
